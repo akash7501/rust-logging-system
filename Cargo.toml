@@ -1,0 +1,20 @@
+[package]
+name = "k8sapi"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+kube = { version = "2.0.1", features = ["runtime", "derive"] } #
+k8s-openapi = { version = "0.26.0", features = ["latest", "schemars"] } #
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tokio = { version = "1", features = ["full"] }
+anyhow = "1.0.100"
+futures-util = "0.3"
+notify = "8.2.0"
+lazy_static = "1.5.0"
+xxhash-rust = { version = "0.8.6", features = ["xxh3"] }
+axum = "0.7"
+tempfile = "3"
+# Your BTree uses this
+lru = "0.12"
